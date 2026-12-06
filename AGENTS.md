@@ -7,7 +7,7 @@
 - **Backend tests:** `go test -race ./cmd/... ./internal/...`
 - **Frontend tests:** `cd web && npm test`
 - **Smoke check:** `python scripts/validate-repo.py` and `go test ./cmd/... ./internal/...`.
-- **Doc Impact Check:** `python "%USERPROFILE%\.agent-templates\skills\repo-sync\scripts\doc_graph.py" impact --git-diff .`
+- **Doc Impact Check:** `python "%USERPROFILE%\.agent-framework\skills\repo-sync\scripts\doc_graph.py" impact --git-diff .`
 
 ## 2. Repository Identity & Stack
 - **Project Name:** Cloud Manager (`cloud-manager`)
